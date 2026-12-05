@@ -1,0 +1,31 @@
+.chatbotBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: var(--color-primary, #0056b3);
+  color: var(--color-white, #ffffff);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  z-index: 9999;
+  transition: background-color 0.3s ease;
+}
+
+.chatbotBtn:hover {
+  background-color: var(--color-primary-dark, #004494);
+}
+
+@media (max-width: 768px) {
+  .chatbotBtn {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+  }
+}

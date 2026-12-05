@@ -1,0 +1,206 @@
+{ 
+  "adventure-across-ceylon": { 
+    "title": "Aventure à Travers Ceylan", 
+    "subtitle": "Colombo Kitulgala Knuckles Ella Arugam Bay Tissamaharama Galle", 
+    "duration": "13 Jours", 
+    "price": "À partir de 1 820 USD par personne", 
+    "description": "Vivez le Sri Lanka à travers un voyage rempli d'aventure, de montagnes, de 
+forêts, de faune et de charme côtier. Du rafting en eau vive à Kitulgala et de la randonnée de 
+plusieurs jours dans la chaîne des Knuckles à la culture détendue du surf d'Arugam Bay, en 
+passant par la pêche traditionnelle, les safaris animaliers et les rues historiques de Galle, cet 
+itinéraire rassemble certaines des expériences de plein air les plus mémorables de l'île.", 
+    "itinerary": [ 
+      { 
+        "day": 1, 
+        "title": "Aéroport de Colombo → Kitulgala", 
+        "description": "Bienvenue au Sri Lanka. Votre chauffeur vous accueillera à l'aéroport avant 
+de voyager vers Kitulgala, une destination tropicale luxuriante entourée de forêt tropicale, de 
+rivières et de paysages de montagne spectaculaires.", 
+        "image": "/Experiences Images/Colombo/Lotus Tower.jpg" 
+      }, 
+      { 
+        "day": 2, 
+        "title": "Kitulgala → Kitulgala", 
+        "description": "Commencez par une promenade guidée à travers une forêt tropicale en 
+régénération. Plus tard, profitez d'une aventure exaltante de rafting en eau vive sur la rivière 
+Kelani.", 
+        "image": "/Experiences Images/Kitulgala/White Water Rafting.jfif" 
+      }, 
+      { 
+        "day": 3, 
+        "title": "Kitulgala → Knuckles", 
+        "description": "Voyagez vers la spectaculaire chaîne de montagnes des Knuckles. En route, 
+visitez le temple sacré de la Dent à Kandy, l'un des sites bouddhistes les plus importants du Sri 
+Lanka.", 
+        "image": "/journey page/Island Adventures/47.jpg" 
+      }, 
+      { 
+        "day": 4, 
+        "title": "Knuckles → Knuckles", 
+        "description": "Commencez votre première journée complète de randonnée dans la chaîne 
+des Knuckles avec un guide spécialisé. Le sentier traverse des plantations de thé, des forêts 
+naines et des forêts de nuages avant d'atteindre Corbet Gap.", 
+        "image": "/Experiences Images/Knuckles/Knuckles Mountain Range.jpg" 
+      }, 
+      { 
+        "day": 5, 
+        "title": "Knuckles → Knuckles", 
+        "description": "Levez-vous tôt pour un magnifique lever de soleil sur la montagne avant de 
+commencer votre deuxième journée de randonnée. Suivez des sentiers surplombant les vallées 
+occidentales, en passant par des forêts, des terrasses de riz, des potagers et de petites 
+cascades.", 
+        "image": "/Experiences Images/Knuckles/Knuckles Mountain Range.jpg" 
+      }, 
+      { 
+        "day": 6, 
+        "title": "Knuckles → Ella", 
+        "description": "Voyagez vers Ella. Profitez d'une randonnée facile jusqu'au Little Adam's 
+Peak, entouré de vues spectaculaires sur la faille d'Ella et de collines verdoyantes. Les amateurs 
+d'aventure peuvent également choisir la méga tyrolienne.", 
+        "image": "/journey page/Island Adventures/48.jpg" 
+      }, 
+      { 
+        "day": 7, 
+        "title": "Ella → Ella", 
+        "description": "Passez la journée à explorer Ella avec un guide de randonnée spécialisé. 
+Selon le sentier, vous pourrez vous promener dans des forêts d'eucalyptus, découvrir des 
+cascades et visiter des plantations de thé locales.", 
+        "image": "/journey page/Island Adventures/49.jpg" 
+      }, 
+      { 
+        "day": 8, 
+        "title": "Ella → Arugam Bay", 
+        "description": "Laissez les montagnes derrière vous et voyagez vers la célèbre côte est du 
+Sri Lanka. Arrêtez-vous aux impressionnantes chutes de Ravana. Continuez vers Arugam Bay, 
+réputée pour sa culture du surf et son atmosphère détendue.", 
+        "image": "/Experiences Images/Arugam Bay/Arugam Bay Surfing.jfif" 
+      }, 
+      { 
+        "day": 9, 
+        "title": "Arugam Bay → Arugam Bay", 
+        "description": "Profitez d'une journée de détente à Arugam Bay. Profitez des célèbres 
+vagues de la région avec une leçon de surf dédiée. Le reste de la journée est à vous pour 
+profiter de la plage.", 
+        "image": "/Experiences Images/Arugam Bay/Elephant Rock.jfif" 
+      }, 
+      { 
+        "day": 10, 
+        "title": "Arugam Bay → Arugam Bay", 
+        "description": "Commencez la journée par une paisible excursion en bateau sur la lagune 
+d'Urani, en explorant ses mangroves, ses voies navigables et sa riche biodiversité. Plus tard, 
+aventurez-vous dans le parc national de Kumana pour un safari en jeep d'une demi-journée.", 
+        "image": "/Experiences Images/Arugam Bay/Panama Crocodile.webp" 
+      }, 
+      { 
+        "day": 11, 
+        "title": "Arugam Bay → Tissamaharama", 
+        "description": "Voyagez vers Tissamaharama. Visitez l'ancien temple bouddhiste et son 
+remarquable stupa blanc avant de profiter d'une expérience de pêche traditionnelle sur le lac 
+de Tissamaharama.", 
+        "image": "/Experiences Images/Arugam Bay/Kumana Safari.jpg" 
+      }, 
+      { 
+        "day": 12, 
+        "title": "Tissamaharama → Galle", 
+        "description": "Continuez vers la côte sud. Profitez d'une occasion facultative de faire de la 
+plongée sous-marine autour de Polhena. Continuez vers Galle et explorez les rues 
+atmosphériques du célèbre fort de Galle.", 
+        "image": "/Experiences Images/Galle/Galle Fort Ramparts.jpg" 
+      }, 
+      { 
+        "day": 13, 
+        "title": "Galle → Aéroport de Colombo", 
+        "description": "Votre aventure sri-lankaise s'achève par un transfert de Galle à l'aéroport 
+international Bandaranaike de Colombo.", 
+        "image": "/Experiences Images/Colombo/Lotus Tower.jpg" 
+      } 
+    ], 
+    "destinations": [ 
+      { 
+        "location": "Colombo", 
+        "description": "Là où le Sri Lanka moderne prend vie", 
+        "image": "/Experiences Images/Colombo/Colombo National Museum.jpg" 
+      }, 
+      { 
+        "location": "Knuckles", 
+        "description": "Une nature sauvage de montagnes et de brume", 
+        "image": "/Experiences Images/Knuckles/Knuckles Mountain Range.jpg" 
+      }, 
+      { 
+        "location": "Ella", 
+        "description": "Où les montagnes rencontrent l'aventure", 
+        "image": "/Experiences Images/Ella/Amba Estate Tea Experience.jpg" 
+      }, 
+      { 
+        "location": "Arugam Bay", 
+        "description": "La côte du surf du Sri Lanka", 
+        "image": "/Experiences Images/Arugam Bay/Arugam Bay Surfing.jfif" 
+      }, 
+      { 
+        "location": "Tissamaharama", 
+        "description": "Porte d'entrée de la nature sauvage", 
+        "image": "/Experiences Images/Tissamaharama/Kataragama.jfif" 
+      }, 
+      { 
+        "location": "Galle", 
+        "description": "Charme colonial au bord de l'océan Indien", 
+        "image": "/Experiences Images/Galle/Galle Fort Ramparts.jpg" 
+      } 
+    ], 
+    "similarJourneys": [ 
+      { 
+        "title": "Dans la Nature Sauvage", 
+        "duration": "10 Jours", 
+        "description": "Wilpattu Sigiriya Gal Oya Yala", 
+        "price": "1 300 USD" 
+      } 
+    ], 
+    "signature Experiences": [ 
+      "Rafting en eau vive sur la rivière Kelani", 
+      "Temple de la Dent à Kandy", 
+      "Randonnée guidée de deux jours dans la chaîne de montagnes des Knuckles", 
+      "Little Adam's Peak à Ella", 
+      "Journée complète de randonnée à travers les paysages de montagne d'Ella", 
+      "Leçon de surf à Arugam Bay", 
+      "Exploration en bateau de la lagune d'Urani", 
+      "Safari en jeep dans le parc national de Kumana", 
+      "Pêche à la ligne traditionnelle sur le lac de Tissamaharama", 
+      "Le fort de Galle et son héritage colonial" 
+    ], 
+    "packageIncludes": [ 
+      "Transport privé climatisé tout au long du voyage", 
+      "Chauffeur-guide anglophone", 
+      "Transport en voiture privée", 
+      "Carburant, péages et frais de stationnement", 
+      "Hébergement et repas du chauffeur", 
+      "Hébergement en chambre double tout au long du circuit", 
+      "Formule demi-pension dans tous les hébergements", 
+      "Cadeau de bienvenue surprise d'une entreprise de commerce équitable", 
+      "Taxes gouvernementales applicables", 
+      "Assistance 24/7 de notre équipe anglophone basée à Colombo" 
+    ], 
+    "includedActivities": [ 
+      "Rafting en eau vive à Kitulgala", 
+      "Randonnée du premier jour dans la chaîne des Knuckles avec Ravi", 
+      "Randonnée du deuxième jour dans la chaîne des Knuckles avec Ravi", 
+      "Activité de méga tyrolienne (Flying Ravana)", 
+      "Journée complète de randonnée avec Deen", 
+      "Leçon de surf", 
+      "Excursion en bateau sur la lagune d'Urani", 
+      "Safari d'une demi-journée en jeep dans le parc national de Kumana - Jeep uniquement", 
+      "Expérience de pêche à la ligne traditionnelle sur un lac - Lantern Trails" 
+    ], 
+    "notIncluded": [ 
+      "Vols internationaux", 
+      "Assurance voyage", 
+      "Boissons pendant les repas", 
+      "Déjeuners et dîners sauf indication contraire", 
+      "Visites et activités non mentionnées sous \"Activités incluses\"", 
+      "Frais de visa", 
+      "Pourboires pour le chauffeur et les prestataires de services locaux", 
+      "Dépenses personnelles", 
+      "Activités optionnelles non spécifiquement listées comme incluses" 
+    ], 
+    "image": "/journey page/Island Adventures/29.jpg" 
+  } 
+} 

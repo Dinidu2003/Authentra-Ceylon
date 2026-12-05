@@ -1,0 +1,114 @@
+.section {
+  padding: 6rem 0;
+  background-color: #fcfcfc;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+.subtitle {
+  color: #555;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.subtitleIcon {
+  width: 10px;
+  height: 10px;
+  background-color: #d11242; /* Red dot like in screenshot */
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: #777;
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  color: var(--color-text);
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.description {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.mapWrapper {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Sri_Lanka_location_map.svg/1024px-Sri_Lanka_location_map.svg.png');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 10;
+}
+
+.pinDot {
+  width: 16px;
+  height: 16px;
+  background-color: #d11242; /* Highlight color */
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(209, 18, 66, 0.3);
+  animation: pulse 2s infinite;
+}
+
+.pinLabel {
+  background: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  color: var(--color-text);
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(209, 18, 66, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(209, 18, 66, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(209, 18, 66, 0); }
+}
+
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  
+  .mapWrapper {
+    height: 400px;
+  }
+}

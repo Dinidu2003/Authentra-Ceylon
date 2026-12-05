@@ -1,0 +1,259 @@
+.directorSection {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .directorSection {
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+  }
+}
+
+.imageWrapper {
+  flex: 1;
+  width: 100%;
+  max-width: 500px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.directorImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 4/5;
+  transition: transform 0.5s ease;
+}
+
+.directorImage:hover {
+  transform: scale(1.05);
+}
+
+.textWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote {
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--color-black);
+  margin-bottom: 24px;
+  border-left: 4px solid var(--color-primary);
+  padding-left: 20px;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .grid2 {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+}
+
+.missionVisionGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+@media (min-width: 992px) {
+  .missionVisionGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  background: var(--color-white);
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.cardTitle {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+}
+
+.commitmentGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  text-align: left;
+}
+
+@media (min-width: 768px) {
+  .commitmentGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .commitmentGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.commitmentItem {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 25px;
+  border-radius: var(--radius-card);
+  border-left: 3px solid var(--color-primary);
+}
+
+.whyUsList {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto 50px;
+  text-align: left;
+}
+
+@media (min-width: 768px) {
+  .whyUsList {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 992px) {
+  .whyUsList {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.whyUsItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: var(--color-white);
+  padding: 40px 30px;
+  border-radius: var(--radius-card);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whyUsItem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.whyUsIcon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--color-primary);
+}
+
+.whyUsTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-black);
+  margin-bottom: 12px;
+  font-family: var(--font-heading);
+}
+
+.whyUsDesc {
+  font-size: 0.95rem;
+  color: var(--color-text);
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+.goalBanner {
+  background: var(--color-primary);
+  color: var(--color-white);
+  padding: 50px 40px;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  margin: 60px 0;
+  box-shadow: var(--shadow-soft);
+  position: relative;
+  overflow: hidden;
+}
+
+.goalText {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.6;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+
+.leadText {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  opacity: 0.9;
+  margin-bottom: 24px;
+  color: var(--color-text);
+}
+
+.standardText {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  opacity: 0.9;
+  margin-bottom: 20px;
+  color: var(--color-text);
+}
+
+@media (max-width: 768px) {
+  .commitmentGrid {
+    text-align: center;
+  }
+  .commitmentItem {
+    border-left: none;
+    border-top: 3px solid var(--color-primary);
+    text-align: center;
+    padding: 25px 15px;
+  }
+  .goalBanner {
+    padding: 30px 20px;
+    margin: 40px 0;
+  }
+  .quote {
+    border-left: none;
+    border-top: 3px solid var(--color-primary);
+    padding-left: 0;
+    padding-top: 20px;
+    text-align: center;
+  }
+  .textWrapper {
+    text-align: center;
+    align-items: center;
+  }
+  .leadText, .standardText {
+    text-align: center;
+  }
+  .whyUsList {
+    text-align: center;
+  }
+  .whyUsItem {
+    align-items: center;
+    text-align: center;
+  }
+  .card {
+    text-align: center;
+  }
+}

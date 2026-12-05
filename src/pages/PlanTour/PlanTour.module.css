@@ -1,0 +1,368 @@
+.planTourSection {
+  padding: 4rem 0;
+  background-color: var(--color-background);
+}
+
+.planTourWrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: var(--color-white);
+  padding: 4rem;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.sectionHeader {
+  margin-bottom: 2.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.sectionTitle {
+  font-size: 1.8rem;
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+
+.sectionDesc {
+  color: #555555;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.formGroup {
+  margin-bottom: 2.5rem;
+}
+
+.formLabel {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.8rem;
+  color: var(--color-text);
+  font-size: 1.05rem;
+}
+
+.formInput {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 8px;
+  background: var(--color-white);
+  color: var(--color-text);
+  font-size: 1rem;
+  transition: var(--transition-smooth);
+  font-family: var(--font-body);
+}
+
+textarea.formInput {
+  resize: vertical;
+}
+
+.formInput:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background: var(--color-white);
+  box-shadow: 0 0 0 3px rgba(47, 107, 63, 0.1);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+/* Radio buttons & Yes/No */
+.radioGroup {
+  display: flex;
+  gap: 1rem;
+}
+
+.radioBtn {
+  flex: 1;
+  padding: 1.2rem;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  background: var(--color-white);
+}
+
+.radioBtn.selected {
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-hover);
+}
+
+.radioBtn:hover:not(.selected) {
+  border-color: var(--color-primary);
+  background: var(--color-white);
+}
+
+/* Image Grids */
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.imageGridSmall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 1.2rem;
+}
+
+.imageCard {
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  position: relative;
+  background: var(--color-white);
+  text-align: center;
+  padding-bottom: 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.imageCard:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(47, 107, 63, 0.3);
+}
+
+.imageCard.selected {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-hover);
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.imageCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.imageCard img.containImage {
+  object-fit: contain;
+  padding: 15px;
+  background-color: var(--color-white);
+}
+
+.imageCard:hover img {
+  transform: scale(1.08);
+}
+
+.imageLabel {
+  font-weight: 500;
+  padding: 0 0.5rem;
+  color: var(--color-text);
+  display: block;
+  font-size: 0.95rem;
+}
+
+.imageSubLabel {
+  font-size: 0.8rem;
+  color: #666;
+  padding: 0.2rem 0.5rem 0 0.5rem;
+  display: block;
+  line-height: 1.4;
+}
+
+.checkmark {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: var(--transition-smooth);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.imageCard.selected .checkmark {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Range Sliders */
+.sliderWrapper {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.sliderInput {
+  flex: 1;
+  -webkit-appearance: none;
+  height: 4px;
+  background: rgba(0,0,0,0.1);
+  border-radius: 2px;
+  outline: none;
+}
+
+.sliderInput::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 8px rgba(47, 107, 63, 0.4);
+}
+
+.sliderInput::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.sliderValue {
+  font-weight: 600;
+  color: var(--color-primary);
+  min-width: 100px;
+  text-align: right;
+  font-size: 1.1rem;
+}
+
+/* Breakdown Controls */
+.breakdownGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  background: var(--color-white);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+  margin-top: 1.5rem;
+}
+
+.counterControl {
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  margin-top: 0.8rem;
+  background: var(--color-white);
+  padding: 0.2rem;
+}
+
+.counterBtn {
+  background: #F0F0F0;
+  border: none;
+  color: var(--color-text);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.counterBtn:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.counterValue {
+  flex: 1;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Checkbox lists */
+.checkboxList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.checkboxItem {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  cursor: pointer;
+}
+
+.checkboxItem input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.checkboxItem label {
+  cursor: pointer;
+  color: #444;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+
+.checkboxItem:hover label {
+  color: var(--color-primary);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .planTourWrapper {
+    padding: 2rem 1.5rem;
+    border-radius: 0;
+    overflow-x: hidden;
+  }
+  
+  .formInput {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .radioGroup {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .checkboxList {
+    grid-template-columns: 1fr;
+  }
+
+  .breakdownGrid {
+    padding: 1.5rem;
+  }
+}

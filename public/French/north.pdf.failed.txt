@@ -1,0 +1,216 @@
+{ 
+  "northern-soul-of-ceylon": { 
+    "title": "L'Âme du Nord de Ceylan", 
+    "subtitle": "Colombo Negombo Anuradhapura Jaffna Trincomalee Batticaloa . Arugam Bay  Belihul Oya Sinharaja Rathnapura", 
+    "duration": "17 Jours", 
+    "price": "À partir de 2 350 USD par personne", 
+    "description": "Découvrez une autre facette du Sri Lanka lors d'un voyage à travers les  paysages du nord et de l'est de l'île, où d'anciennes capitales, l'héritage hindou et bouddhiste,  les communautés locales dynamiques, la faune, les lagunes, les forêts et les moyens de  subsistance traditionnels se rencontrent. Du cœur culturel d'Anuradhapura et de l'héritage  tamoul distinctif de Jaffna à la beauté intacte de la côte est et aux forêts d'émeraude de  Sinharaja, cet itinéraire combine des rencontres culturelles significatives avec des expériences  immersives dans la nature.", 
+    "itinerary": [ 
+      { 
+        "day": 1, 
+        "title": "Aéroport de Colombo → Negombo", 
+        "description": "Bienvenue au Sri Lanka. Votre chauffeur vous accueillera à l'aéroport avant  de vous transférer à Negombo. Imprégnez-vous de l'atmosphère tropicale, du cadre décontracté  du bord de mer et des premières impressions de la vie insulaire.", 
+        "image": "/journey page/Coastal Bliss/Coasts of Ceylon/17.jpg" 
+      }, 
+      { 
+        "day": 2, 
+        "title": "Negombo → Anuradhapura", 
+        "description": "Explorez le marché aux poissons animé et les églises coloniales de  Negombo. Continuez vers le nord en direction d'Anuradhapura avec une visite au temple hindou  Munneswaram Kovil à Chilaw.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/2.jpg" 
+      }, 
+      { 
+        "day": 3, 
+        "title": "Anuradhapura → Anuradhapura", 
+        "description": "Passez la journée à découvrir la magnifique ancienne capitale  d'Anuradhapura. Explorez ses monuments sacrés, ses anciens monastères, ses stupas et ses  remarquables ouvrages d'irrigation.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/3.jpg" 
+      }, 
+      { 
+        "day": 4, 
+        "title": "Anuradhapura → Jaffna", 
+        "description": "Continuez vers Mihintale, un lieu de pèlerinage sacré. Arrivez à Jaffna et  vivez une rencontre culinaire et culturelle immersive avec une famille locale.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/4.jpg" 
+      }, 
+      { 
+        "day": 5, 
+        "title": "Jaffna → Jaffna", 
+        "description": "Découvrez les paysages uniques et le patrimoine du nord du Sri Lanka.  Visitez Kandarodai, Keerimalai, Point Pedro, Manatkadu et le temple hindou de Vallipuram.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/5.jfif" 
+      }, 
+      { 
+        "day": 6, 
+        "title": "Jaffna → Jaffna", 
+        "description": "Profitez d'une excursion sur les îles de Delft et Nainativu. Delft est connue  pour ses murs de corail distinctifs et ses poneys sauvages, tandis que Nainativu offre une  diversité remarquable de traditions religieuses.", 
+        "image": "/Experiences Images/Jaffna/Delft Island.jfif" 
+      }, 
+      { 
+        "day": 7, 
+        "title": "Jaffna → Trincomalee", 
+        "description": "Explorez le cœur culturel de Jaffna. Visitez le fort historique de Jaffna, la  célèbre bibliothèque de Jaffna et le temple sacré de Nallur. Voyagez en direction de  Trincomalee.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/7.jpg" 
+      }, 
+      { 
+        "day": 8, 
+        "title": "Trincomalee → Trincomalee", 
+        "description": "Visitez Koneswaram Kovil et les célèbres sources chaudes de la région. Le  soir, découvrez les eaux tranquilles de la lagune d'Uppuveli lors d'une excursion de pêche  traditionnelle entourée de mangroves.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/8.jpg" 
+      }, 
+      { 
+        "day": 9, 
+        "title": "Trincomalee → Batticaloa", 
+        "description": "Voyagez vers le sud le long de la côte est du Sri Lanka jusqu'à Batticaloa.  Explorez cette ville atmosphérique et relativement méconnue, avec sa lagune, son fort  historique et ses temples hindous.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/9.jpg" 
+      }, 
+      { 
+        "day": 10, 
+        "title": "Batticaloa → Batticaloa", 
+        "description": "Aventurez-vous dans les paysages ruraux autour d'Unnichai. Rencontrez les  communautés locales et observez les agriculteurs travaillant dans les rizières. Montez à bord  d'un bateau de pêche traditionnel pour une promenade paisible sur le réservoir d'Unnichai.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/10.jpg" 
+      }, 
+      { 
+        "day": 11, 
+        "title": "Batticaloa → Arugam Bay", 
+        "description": "Continuez le long de la côte est en direction d'Arugam Bay. Aventurez-vous  dans le parc national de Kumana lors d'un safari en jeep d'une demi-journée pour observer la  faune et la riche avifaune du Sri Lanka.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/11.jpg" 
+      }, 
+      { 
+        "day": 12, 
+        "title": "Arugam Bay → Arugam Bay", 
+        "description": "Commencez la journée par une paisible promenade en bateau sur la lagune  d'Urani. Plus tard, explorez l'atmosphère détendue d'Arugam Bay, en profitant de l'ambiance  côtière bohème.", 
+        "image": "/Experiences Images/Arugam Bay/Arugam Bay Surfing.jfif" 
+      }, 
+      { 
+        "day": 13, 
+        "title": "Arugam Bay → Belihul Oya", 
+        "description": "Voyagez à l'intérieur des terres vers les collines verdoyantes de Belihul Oya.  Faites un détour par les chutes de Pahanthudawa, une magnifique cascade se jetant dans un  bassin rocheux naturel.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/14.jpg" 
+      }, 
+      { 
+        "day": 14, 
+        "title": "Belihul Oya → Belihul Oya", 
+        "description": "Passez la journée à explorer la campagne autour de Belihul Oya lors d'une  randonnée guidée d'une demi-journée. Promenez-vous à travers les rizières, les potagers et les  paysages de jungle.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/12.webp" 
+      }, 
+      { 
+        "day": 15, 
+        "title": "Belihul Oya → Sinharaja", 
+        "description": "Voyagez vers Sinharaja et pénétrez dans l'un des environnements naturels  les plus précieux du Sri Lanka. Explorez la forêt tropicale de Sinharaja, classée par l'UNESCO, lors  d'une randonnée de 5 km.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/15.jpg" 
+      }, 
+      { 
+        "day": 16, 
+        "title": "Sinharaja → Rathnapura", 
+        "description": "Continuez vers Rathnapura, la célèbre Cité des Pierres Précieuses du Sri  Lanka. Découvrez le monde traditionnel de l'extraction de pierres précieuses, en visitant le  marché aux pierres précieuses et une boutique de pierres précieuses locale.", 
+        "image": "/Experiences Images/Rathnapura/Gem Mine.jfif" 
+      }, 
+      { 
+        "day": 17, 
+        "title": "Rathnapura → Aéroport de Colombo", 
+        "description": "Votre voyage à travers le Sri Lanka se termine par un transfert à l'aéroport  international Bandaranaike de Colombo.", 
+        "image": "/Experiences Images/Colombo/Colombo National Museum.jpg" 
+      } 
+    ], 
+    "destinations": [ 
+      { 
+        "location": "Belihul Oya", 
+        "description": "Découvrez Belihul Oya.", 
+        "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/bel.jpg" 
+      }, 
+      { 
+        "location": "Colombo", 
+        "description": "Là où le Sri Lanka moderne prend vie", 
+        "image": "/Experiences Images/Colombo/Colombo National Museum.jpg" 
+      }, 
+      { 
+        "location": "Negombo", 
+        "description": "La porte d'entrée maritime du Sri Lanka", 
+        "image": "/Experiences Images/Negombo/Angurukaramulla Temple.jpg" 
+      }, 
+      { 
+        "location": "Anuradhapura", 
+        "description": "Là où l'histoire antique du Sri Lanka a commencé", 
+        "image": "/Experiences Images/Anuradhapura/Anuradhapura Ancient City.jpg" 
+      }, 
+      { 
+        "location": "Jaffna", 
+        "description": "Une culture pas comme les autres", 
+        "image": "/Experiences Images/Jaffna/Delft Island.jfif" 
+      }, 
+      { 
+        "location": "Trincomalee", 
+        "description": "Une côte aux eaux turquoises", 
+        "image": "/Experiences Images/Trincomalee/Fort Frederick.jfif" 
+      }, 
+      { 
+        "location": "Batticaloa", 
+        "description": "Où la lagune rencontre la mer", 
+        "image": "/Experiences Images/Batticaloa/Batticaloa Fort.jpg" 
+      }, 
+      { 
+        "location": "Arugam Bay", 
+        "description": "La côte du surf du Sri Lanka", 
+        "image": "/Experiences Images/Arugam Bay/Arugam Bay Surfing.jfif" 
+      }, 
+      { 
+        "location": "Sinharaja", 
+        "description": "Au cœur de la forêt tropicale", 
+        "image": "/Experiences Images/Sinharaja/Sinharaja Rainforest.jpg" 
+      } 
+    ], 
+    "similarJourneys": [ 
+      { 
+        "title": "Au-delà du Familier", 
+        "duration": "11 Jours", 
+        "description": "Riverston · Gal Oya · Mahiyanganaya", 
+        "price": "1 460 USD" 
+      } 
+    ], 
+    "signatureExperiences": [ 
+      "L'ancienne Anuradhapura et le site sacré de Mihintale", 
+      "Traditions culinaires et de poterie de Jaffna", 
+      "Exploration insulaire de Delft et Nainativu", 
+      "Pêche dans la mangrove au coucher du soleil à Trincomalee", 
+      "Navigation rurale et vie de village autour d'Unnichai", 
+      "Safari animalier dans le parc national de Kumana", 
+      "Exploration en bateau de la lagune d'Urani", 
+      "Randonnée guidée à Belihul Oya", 
+      "Expérience immersive dans la forêt tropicale de Sinharaja", 
+      "Extraction traditionnelle de pierres précieuses à Rathnapura" 
+    ], 
+    "packageIncludes": [ 
+      "Transport privé climatisé tout au long du voyage", 
+      "Chauffeur-guide anglophone", 
+      "Transport en voiture privée", 
+      "Carburant, péages et frais de stationnement", 
+      "Hébergement et repas du chauffeur", 
+      "Hébergement en chambre double tout au long du circuit", 
+      "Formule demi-pension dans tous les hébergements", 
+      "Cadeau de bienvenue surprise d'une entreprise de commerce équitable", 
+      "Taxes gouvernementales applicables", 
+      "Assistance 24/7 de notre équipe anglophone basée à Colombo" 
+    ], 
+    "includedActivities": [ 
+      "Héritage culinaire à Jaffna – Lantern Trails", 
+      "Bateau privé vers les îles de Delft et Nainativu", 
+      "Pêche dans la mangrove au coucher du soleil – Une expérience tranquille à Trincomalee", 
+      "Est & Ouest – Navigation à Unnichai", 
+      "Safari en jeep d'une demi-journée dans le parc national de Kumana – Jeep uniquement", 
+      "Excursion en bateau sur la lagune d'Urani", 
+      "Randonnée d'une demi-journée avec Deen – Belihul Oya", 
+      "Randonnée à Sinharaja – 5 km / Environ 2 heures", 
+      "Visite des pierres précieuses à Rathnapura" 
+    ], 
+    "notIncluded": [ 
+      "Vols internationaux", 
+      "Assurance voyage", 
+      "Boissons pendant les repas", 
+      "Déjeuners et dîners sauf indication contraire", 
+      "Visites et activités non mentionnées sous "Activités incluses"", 
+      "Frais de visa", 
+      "Pourboires pour le chauffeur et les prestataires de services locaux", 
+      "Dépenses personnelles", 
+      "Transport terrestre sur les îles de Delft et Nainativu", 
+      "Tout service non spécifiquement mentionné sous "Le forfait comprend" ou "Activités  incluses"" 
+    ], 
+    "image": "/journey page/Hidden Ceylon/Northern Soul of Ceylon/34.jpg" 
+  } 
+} 
